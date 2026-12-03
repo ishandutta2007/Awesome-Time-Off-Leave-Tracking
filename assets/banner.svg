@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f2942" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="pillGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="pillGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Background Elements (kept in outer/lower areas away from center text) -->
+  <g opacity="0.85">
+    <!-- Top-left floating pill -->
+    <g>
+      <rect x="48" y="34" width="150" height="32" rx="16" fill="url(#pillGrad1)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="68" cy="50" r="5" fill="#34d399" />
+      <text x="82" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">PTO Approved</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Top-right floating pill -->
+    <g>
+      <rect x="980" y="36" width="170" height="32" rx="16" fill="url(#pillGrad2)" stroke="#34d399" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="1000" cy="52" r="5" fill="#38bdf8" />
+      <text x="1014" y="57" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">Holiday Sync: On</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="6s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Bottom-left accrual bar -->
+    <g>
+      <rect x="48" y="238" width="190" height="28" rx="14" fill="#1e293b" stroke="#475569" stroke-width="1" />
+      <rect x="54" y="244" width="120" height="16" rx="8" fill="url(#accentGrad)" opacity="0.55">
+        <animate attributeName="width" values="80;150;80" dur="7s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Bottom-right calendar dots -->
+    <g>
+      <rect x="990" y="234" width="160" height="32" rx="16" fill="#1e293b" stroke="#475569" stroke-width="1" />
+      <circle cx="1015" cy="250" r="5" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1040" cy="250" r="5" fill="#818cf8">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" begin="0.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1065" cy="250" r="5" fill="#34d399">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" begin="1.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="1084" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Team OOO</text>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, clear contrast) -->
+  <g>
+    <rect x="240" y="82" width="720" height="136" rx="16" fill="#0f172a" fill-opacity="0.72" stroke="url(#accentGrad)" stroke-opacity="0.4" stroke-width="1.5" />
+    <text x="600" y="140" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">
+      Awesome Time-Off &amp; Leave Tracking
+    </text>
+    <text x="600" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms &amp; Open-Source PTO/HRIS Projects
+    </text>
+  </g>
+</svg>
